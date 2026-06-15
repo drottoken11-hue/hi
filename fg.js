@@ -429,4 +429,4 @@ ${bar} (**${size}cm**)`);
 
 });
 
-client.login('d');
+client.login('DISCORD_BOT_TOKEN');
